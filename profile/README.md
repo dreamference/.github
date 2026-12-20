@@ -6,5 +6,5 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dreamference/ragon"><b>Ragon</b></a>: a private coding agent and assistant that runs entirely on your NVIDIA GB10.
+  <a href="https://github.com/dreamference/ragon"><b>Ragon</b></a>: a Local AI engine. Match Anthropic and OpenAI on hardware you own. Runs entirely on your DGX Spark, Apple silicon Mac or AMD Ryzen AI Max PC.
 </p>
